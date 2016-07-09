@@ -5,3 +5,6 @@ Copy gmp-src and python-src from build/benchmark/ to benchmark/
 
 
 1. Ubuntu 14.04 has bug with Python 2.7 thus hg(Mercurial) cannot be used.
+
+
+http://redmine.lighttpd.net/projects/lighttpd/repository/1/revisions/2662/diff
