@@ -8,3 +8,5 @@ Copy gmp-src and python-src from build/benchmark/ to benchmark/
 
 
 http://redmine.lighttpd.net/projects/lighttpd/repository/1/revisions/2662/diff
+https://hg.python.org/cpython/rev/69935
+http://git.savannah.gnu.org/cgit/gzip.git/commit/?id=884ef6
